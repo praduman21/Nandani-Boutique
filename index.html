@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nandani Boutique | Luxury Indian Ethnic Wear — DLF City Phase 4, Gurgaon</title>
+  <meta name="description" content="Nandani Boutique in DLF City Phase 4, Gurgaon, Haryana. Discover curated Indian ethnic wear including sarees, suits, lehengas, kurtis, dresses, and festive collections." />
+  <meta property="og:title" content="Nandani Boutique | Timeless Elegance, Crafted for You" />
+  <meta property="og:description" content="Curated Indian ethnic fashion boutique in DLF City Phase 4, Gurgaon, Haryana." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blush: {
+              DEFAULT: '#F7E7E6',
+              deep: '#F3D5D2',
+              soft: '#FBF3F2',
+            },
+            ivory: '#FAF7F2',
+            burgundy: {
+              DEFAULT: '#5B1626',
+              dark: '#430F1B',
+              light: '#7A2337',
+            },
+            gold: {
+              DEFAULT: '#C5A059',
+              light: '#D4AF37',
+              soft: '#E6D2A2',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            luxury: '0 20px 50px -15px rgba(91, 22, 38, 0.12)',
+            card: '0 10px 30px -12px rgba(67, 15, 27, 0.08)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #2B181C;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Subtle editorial grain overlay on hero */
+    .hero-overlay {
+      background: linear-gradient(
+        105deg,
+        rgba(67, 15, 27, 0.86) 0%,
+        rgba(91, 22, 38, 0.62) 45%,
+        rgba(43, 24, 28, 0.25) 100%
+      );
+    }
+
+    /* Smooth reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C5A059;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #5B1626;
+    }
+
+    /* Glassmorphism header */
+    .glass-nav {
+      background: rgba(250, 247, 242, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(197, 160, 89, 0.22);
+    }
+
+    /* Image graceful hover zoom */
+    .img-zoom {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .group:hover .img-zoom {
+      transform: scale(1.06);
+    }
+
+    /* Modal transitions */
+    .modal-backdrop {
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    /* Hide scrollbar for horizontal pill filters on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-burgundy selection:text-ivory">
+
+  <!-- =========================================================
+       TOP ANNOUNCEMENT BAR (DEMO NOTICE)
+  ========================================================== -->
+  <div class="bg-burgundy-dark text-ivory text-[11px] sm:text-xs tracking-[0.14em] uppercase py-2 px-4 text-center">
+    <span class="text-gold-soft font-medium">Demo Showcase:</span>
+    Sample catalog, indicative prices & placeholder contact details until verified by Nandani Boutique &bull; DLF City Phase 4, Gurgaon
+  </div>
+
+  <!-- =========================================================
+       STICKY GLASSMORPHISM HEADER
+  ========================================================== -->
+  <header id="navbar" class="sticky top-0 z-40 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full border border-gold bg-burgundy text-gold-soft flex items-center justify-center font-serif text-xl font-semibold shadow-sm transition-transform group-hover:scale-105">
+            N
+          </div>
+          <div class="leading-tight">
+            <span class="block font-serif text-xl sm:text-2xl font-semibold tracking-wide text-burgundy">
+              Nandani Boutique
+            </span>
+            <span class="block text-[10px] tracking-[0.22em] uppercase text-gold font-medium">
+              DLF Phase 4 &bull; Gurgaon
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium tracking-wide text-burgundy-dark">
+          <a href="#home" class="hover:text-gold transition-colors">Home</a>
+          <a href="#about" class="hover:text-gold transition-colors">About</a>
+          <a href="#categories" class="hover:text-gold transition-colors">Categories</a>
+          <a href="#featured" class="hover:text-gold transition-colors">Featured</a>
+          <a href="#new-arrivals" class="hover:text-gold transition-colors">New Arrivals</a>
+          <a href="#trending" class="hover:text-gold transition-colors">Trending</a>
+          <a href="#lookbook" class="hover:text-gold transition-colors">Lookbook</a>
+          <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-3">
+          <a href="#whatsapp-enquiry"
+             class="hidden sm:inline-flex items-center gap-2 bg-burgundy hover:bg-burgundy-dark text-ivory text-xs font-medium tracking-wider uppercase px-5 py-2.5 rounded-full transition-all shadow-sm hover:shadow-md border border-gold/30">
+            <i data-lucide="message-circle" class="w-4 h-4 text-gold-soft"></i>
+            Enquire Now
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button id="mobile-menu-btn" aria-label="Toggle Menu"
+                  class="lg:hidden p-2.5 rounded-full border border-gold/40 text-burgundy hover:bg-blush transition-colors">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-t border-gold/25 px-6 py-5 shadow-luxury">
+      <nav class="flex flex-col space-y-3.5 text-sm font-medium text-burgundy-dark">
+        <a href="#home" class="mobile-link py-1 border-b border-blush">Home</a>
+        <a href="#about" class="mobile-link py-1 border-b border-blush">About Nandani Boutique</a>
+        <a href="#categories" class="mobile-link py-1 border-b border-blush">Shop by Category</a>
+        <a href="#featured" class="mobile-link py-1 border-b border-blush">Featured Collection</a>
+        <a href="#new-arrivals" class="mobile-link py-1 border-b border-blush">New Arrivals</a>
+        <a href="#trending" class="mobile-link py-1 border-b border-blush">Trending Collection</a>
+        <a href="#lookbook" class="mobile-link py-1 border-b border-blush">Fashion Lookbook</a>
+        <a href="#whatsapp-enquiry" class="mobile-link py-1 border-b border-blush">WhatsApp Enquiry</a>
+        <a href="#contact" class="mobile-link py-1">Contact & Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. HERO SECTION
+    ========================================================== -->
+    <section id="home" class="relative min-h-[88vh] flex items-center overflow-hidden bg-burgundy-dark">
+      <!-- Background Hero Photography -->
+      <img
+        src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=2000&q=85"
+        onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/430F1B/E6D2A2?text=Nandani+Boutique+Luxury+Ethnic+Wear';"
+        alt="Luxury Indian ethnic silk saree editorial photography at Nandani Boutique"
+        class="absolute inset-0 w-full h-full object-cover object-center scale-105 opacity-90"
+      />
+      <div class="absolute inset-0 hero-overlay"></div>
+
+      <!-- Subtle Decorative Frame -->
+      <div class="absolute inset-6 sm:inset-10 border border-gold/25 rounded-2xl pointer-events-none hidden md:block"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 w-full">
+        <div class="max-w-2xl reveal visible">
+          <div class="inline-flex items-center gap-2.5 bg-ivory/10 backdrop-blur-md border border-gold/40 text-gold-soft px-4 py-1.5 rounded-full text-xs tracking-[0.2em] uppercase mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold-light"></span>
+            DLF City Phase 4 &bull; Gurgaon, Haryana
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium text-ivory leading-[1.1] tracking-tight mb-6">
+            Timeless Elegance, <br />
+            <span class="italic text-gold-soft font-normal">Crafted for You</span>
+          </h1>
+
+          <p class="text-blush/90 text-base sm:text-lg font-light leading-relaxed max-w-xl mb-9">
+            Welcome to <strong class="font-medium text-ivory">Nandani Boutique</strong> — a curated sanctuary of Indian ethnic couture featuring handcrafted sarees, bespoke lehengas, regal suits, kurtis, and festive ensembles designed to celebrate your grace.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#featured"
+               class="inline-flex items-center gap-2.5 bg-gold hover:bg-gold-light text-burgundy-dark font-semibold text-xs sm:text-sm tracking-widest uppercase px-8 py-4 rounded-full transition-all shadow-lg hover:shadow-xl">
+              Explore Collection
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <button onclick="openGeneralWhatsApp()"
+                    class="inline-flex items-center gap-2.5 bg-ivory/10 hover:bg-ivory/20 backdrop-blur-md text-ivory border border-ivory/40 font-medium text-xs sm:text-sm tracking-widest uppercase px-8 py-4 rounded-full transition-all">
+              <i data-lucide="message-circle" class="w-4 h-4 text-gold-soft"></i>
+              WhatsApp Enquiry
+            </button>
+          </div>
+
+          <!-- Editorial Highlight Pills -->
+          <div class="mt-12 pt-8 border-t border-ivory/15 grid grid-cols-3 gap-6 max-w-lg text-ivory">
+            <div>
+              <p class="font-serif text-xl sm:text-2xl text-gold-soft">Curated</p>
+              <p class="text-[11px] uppercase tracking-wider text-blush/80 mt-0.5">Ethnic Silhouettes</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl text-gold-soft">Bespoke</p>
+              <p class="text-[11px] uppercase tracking-wider text-blush/80 mt-0.5">Custom Tailoring</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl text-gold-soft">Personal</p>
+              <p class="text-[11px] uppercase tracking-wider text-blush/80 mt-0.5">Boutique Styling</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT NANDANI BOUTIQUE
+    ========================================================== -->
+    <section id="about" class="py-20 sm:py-28 bg-ivory relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <!-- Editorial Image Composition -->
+          <div class="lg:col-span-6 relative reveal">
+            <div class="relative rounded-3xl overflow-hidden shadow-luxury border border-gold/25 aspect-[4/5] bg-blush">
+              <img
+                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=1000&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x1000/F7E7E6/5B1626?text=Nandani+Boutique+Atelier';"
+                alt="Traditional Indian ethnic wear craftsmanship and textiles"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <!-- Floating Editorial Card -->
+            <div class="hidden sm:block absolute -bottom-6 -right-6 bg-burgundy text-ivory p-6 rounded-2xl shadow-luxury border border-gold/40 max-w-xs">
+              <p class="font-serif italic text-lg text-gold-soft mb-1">“Grace in every weave”</p>
+              <p class="text-xs text-blush/85 leading-relaxed">
+                Dedicated to timeless Indian artistry and tailored silhouettes in DLF City Phase 4, Gurgaon.
+              </p>
+            </div>
+          </div>
+
+          <!-- Narrative Copy -->
+          <div class="lg:col-span-6 reveal">
+            <p class="text-gold text-xs font-semibold tracking-[0.25em] uppercase mb-3">Our Heritage & Philosophy</p>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-burgundy font-medium leading-tight mb-6">
+              The Art of Refined Indian Dressing
+            </h2>
+            <div class="w-16 h-0.5 bg-gold mb-6"></div>
+            <p class="text-stone-700 leading-relaxed mb-5">
+              Nestled in the heart of <strong class="text-burgundy font-medium">DLF City Phase 4, Gurgaon</strong>, Nandani Boutique brings together the richness of traditional Indian craftsmanship and the poise of contemporary silhouettes.
+            </p>
+            <p class="text-stone-600 leading-relaxed mb-8">
+              Whether you are preparing for a grand wedding celebration, a joyful festive gathering, or an intimate evening soirée, our boutique offers a calm, personalized styling experience. Every garment showcased in this demo catalog represents the elegance, textures, and thoughtful detailing our boutique celebrates.
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-5 mb-8">
+              <div class="bg-blush-soft border border-gold/25 rounded-2xl p-5">
+                <i data-lucide="sparkles" class="w-5 h-5 text-burgundy mb-2.5"></i>
+                <h3 class="font-serif text-lg text-burgundy font-medium mb-1">Curated Fabrics</h3>
+                <p class="text-xs text-stone-600 leading-relaxed">Luxurious silks, organzas, georgettes, and embroidered weaves chosen for comfort and drape.</p>
+              </div>
+              <div class="bg-blush-soft border border-gold/25 rounded-2xl p-5">
+                <i data-lucide="scissors" class="w-5 h-5 text-burgundy mb-2.5"></i>
+                <h3 class="font-serif text-lg text-burgundy font-medium mb-1">Bespoke Styling</h3>
+                <p class="text-xs text-stone-600 leading-relaxed">Thoughtful fit guidance and custom tailoring options tailored to your individual preferences.</p>
+              </div>
+            </div>
+
+            <a href="#contact" class="inline-flex items-center gap-2 text-burgundy font-semibold text-xs tracking-[0.2em] uppercase border-b-2 border-gold pb-1 hover:text-gold transition-colors">
+              Visit Our Gurgaon Boutique
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SHOP BY CATEGORY
+    ========================================================== -->
+    <section id="categories" class="py-20 bg-blush-soft border-y border-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="text-gold text-xs font-semibold tracking-[0.25em] uppercase mb-2.5">Explore Silhouettes</p>
+          <h2 class="font-serif text-3xl sm:text-4xl text-burgundy font-medium mb-4">Shop by Category</h2>
+          <p class="text-stone-600 text-sm sm:text-base">
+            Select a category below to filter our curated demo collection and discover styles tailored for every occasion.
+          </p>
+        </div>
+
+        <div id="category-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. FEATURED PRODUCTS & FILTERABLE CATALOG
+    ========================================================== -->
+    <section id="featured" class="py-20 sm:py-24 bg-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <p class="text-gold text-xs font-semibold tracking-[0.25em] uppercase mb-2">Curated Showcase</p>
+            <h2 class="font-serif text-3xl sm:text-4xl text-burgundy font-medium">Featured Collection</h2>
+            <p class="text-stone-600 text-sm mt-2 max-w-xl">
+              Demo products with sample indicative prices for showcase purposes. Actual availability and final pricing are confirmed via WhatsApp enquiry.
+            </p>
+          </div>
+          <!-- Active Filter Status -->
+          <div class="flex items-center gap-2 text-xs text-burgundy bg-blush px-4 py-2 rounded-full border border-gold/30 self-start md:self-auto">
+            <i data-lucide="filter" class="w-3.5 h-3.5"></i>
+            Showing: <strong id="active-filter-label" class="font-semibold">All Collections</strong>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="filter-tabs" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-4 mb-8">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Featured Product Grid -->
+        <div id="featured-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. NEW ARRIVALS
+    ========================================================== -->
+    <section id="new-arrivals" class="py-20 bg-blush/55 border-t border-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <p class="text-gold text-xs font-semibold tracking-[0.25em] uppercase mb-2">Freshly Curated</p>
+            <h2 class="font-serif text-3xl sm:text-4xl text-burgundy font-medium">New Arrivals</h2>
+          </div>
+          <span class="text-xs uppercase tracking-[0.18em] text-burgundy/70 bg-ivory px-4 py-1.5 rounded-full border border-gold/25">
+            Demo Showcase Items
+          </span>
+        </div>
+
+        <div id="new-arrivals-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. TRENDING COLLECTION
+    ========================================================== -->
+    <section id="trending" class="py-20 bg-ivory border-t border-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <p class="text-gold text-xs font-semibold tracking-[0.25em] uppercase mb-2">Most Admired</p>
+            <h2 class="font-serif text-3xl sm:text-4xl text-burgundy font-medium">Trending Collection</h2>
+          </div>
+          <span class="text-xs uppercase tracking-[0.18em] text-burgundy/70 bg-blush px-4 py-1.5 rounded-full border border-gold/25">
+            Sample Indicative Prices
+          </span>
+        </div>
+
+        <div id="trending-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. FASHION LOOKBOOK / GALLERY
+    ========================================================== -->
+    <section id="lookbook" class="py-20 sm:py-24 bg-burgundy text-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="text-gold-soft text-xs font-semibold tracking-[0.25em] uppercase mb-2.5">Editorial Visuals</p>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium mb-4">Fashion Lookbook</h2>
+          <p class="text-blush/85 text-sm sm:text-base font-light">
+            A visual celebration of rich drapes, intricate embroidery, and festive Indian elegance. Click any image to view in detail.
+          </p>
+        </div>
+
+        <div id="lookbook-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. WHATSAPP PRODUCT ENQUIRY SECTION
+    ========================================================== -->
+    <section id="whatsapp-enquiry" class="py-20 sm:py-24 bg-blush-soft relative overflow-hidden">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-ivory rounded-3xl shadow-luxury border border-gold/30 overflow-hidden grid md:grid-cols-12">
+          <!-- Left Editorial Banner -->
+          <div class="md:col-span-5 bg-burgundy text-ivory p-8 sm:p-10 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center mb-6">
+                <i data-lucide="message-circle" class="w-6 h-6 text-gold-soft"></i>
+              </div>
+              <h2 class="font-serif text-3xl font-medium leading-tight mb-4">
+                Personal Styling & WhatsApp Enquiry
+              </h2>
+              <p class="text-blush/85 text-sm leading-relaxed">
+                Looking for a specific silhouette, festive outfit, or custom tailoring guidance? Send us a quick message and our boutique team will assist you.
+              </p>
+            </div>
+            <div class="mt-8 pt-6 border-t border-ivory/15 text-xs text-gold-soft space-y-1.5">
+              <p class="uppercase tracking-widest font-semibold">Placeholder WhatsApp</p>
+              <p class="text-ivory text-sm font-medium">+91 XXXXX XXXXX</p>
+              <p class="text-blush/70 text-[11px]">(Editable placeholder until verified)</p>
+            </div>
+          </div>
+
+          <!-- Right Quick Enquiry Form -->
+          <div class="md:col-span-7 p-8 sm:p-10">
+            <h3 class="font-serif text-2xl text-burgundy mb-6">Start a Quick Chat</h3>
+            <form id="quick-whatsapp-form" class="space-y-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-dark mb-1.5">Your Name</label>
+                <input type="text" id="wa-name" required placeholder="e.g., Ananya Sharma"
+                       class="w-full px-4 py-3 rounded-xl bg-blush-soft border border-gold/30 text-sm focus:outline-none focus:border-burgundy transition-colors" />
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-dark mb-1.5">Category of Interest</label>
+                  <select id="wa-category"
+                          class="w-full px-4 py-3 rounded-xl bg-blush-soft border border-gold/30 text-sm focus:outline-none focus:border-burgundy transition-colors">
+                    <option value="Sarees">Sarees</option>
+                    <option value="Suits">Suits</option>
+                    <option value="Lehengas">Lehengas</option>
+                    <option value="Kurtis">Kurtis</option>
+                    <option value="Dresses">Dresses</option>
+                    <option value="Festive Collection">Festive Collection</option>
+                    <option value="Custom Tailoring">Custom Tailoring</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-dark mb-1.5">Preferred Size</label>
+                  <select id="wa-size"
+                          class="w-full px-4 py-3 rounded-xl bg-blush-soft border border-gold/30 text-sm focus:outline-none focus:border-burgundy transition-colors">
+                    <option value="Not sure yet">Not sure yet</option>
+                    <option value="XS">XS</option>
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="XL">XL</option>
+                    <option value="Custom Tailoring">Custom Tailoring</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-burgundy-dark mb-1.5">Message / Style Preference</label>
+                <textarea id="wa-message" rows="3" placeholder="Tell us about your occasion, colour preference, or any product you liked..."
+                          class="w-full px-4 py-3 rounded-xl bg-blush-soft border border-gold/30 text-sm focus:outline-none focus:border-burgundy transition-colors"></textarea>
+              </div>
+              <button type="submit"
+                      class="w-full inline-flex items-center justify-center gap-2.5 bg-burgundy hover:bg-burgundy-dark text-ivory font-semibold text-xs sm:text-sm tracking-widest uppercase px-6 py-4 rounded-xl transition-all shadow-md hover:shadow-lg">
+                <i data-lucide="send" class="w-4 h-4 text-gold-soft"></i>
+                Launch Pre-Filled WhatsApp Enquiry
+              </button>
+              <p id="wa-feedback" class="hidden text-xs text-center text-burgundy bg-blush p-3 rounded-xl border border-gold/30"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. CONTACT & STORE LOCATION
+    ========================================================== -->
+    <section id="contact" class="py-20 sm:py-24 bg-ivory border-t border-gold/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <p class="text-gold text-xs font-semibold tracking-[0.25em] uppercase mb-2.5">Visit Us</p>
+          <h2 class="font-serif text-3xl sm:text-4xl text-burgundy font-medium mb-3">Contact & Store Location</h2>
+          <p class="text-stone-600 text-sm">
+            Find Nandani Boutique in DLF City Phase 4, Gurgaon. Contact details below include editable placeholders until verified.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Contact Details Card -->
+          <div class="lg:col-span-5 bg-blush-soft border border-gold/30 rounded-3xl p-8 flex flex-col justify-between space-y-6">
+            <div class="space-y-6">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-burgundy text-gold-soft flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-serif text-lg text-burgundy font-medium">Boutique Address</h3>
+                  <p class="text-sm text-stone-700 mt-1">
+                    Nandani Boutique<br />
+                    DLF City Phase 4, Gurgaon, Haryana, India
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-burgundy text-gold-soft flex items-center justify-center shrink-0">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-serif text-lg text-burgundy font-medium">Phone & WhatsApp</h3>
+                  <p class="text-sm text-stone-700 mt-1">Phone: <span class="font-medium">+91 XXXXX XXXXX</span></p>
+                  <p class="text-sm text-stone-700">WhatsApp: <span class="font-medium">+91 XXXXX XXXXX</span></p>
+                  <p class="text-[11px] text-stone-500 mt-0.5">Editable placeholder until verified</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-burgundy text-gold-soft flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-serif text-lg text-burgundy font-medium">Email</h3>
+                  <p class="text-sm text-stone-700 mt-1">contact@example.com</p>
+                  <p class="text-[11px] text-stone-500 mt-0.5">Editable placeholder until verified</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-full bg-burgundy text-gold-soft flex items-center justify-center shrink-0">
+                  <i data-lucide="clock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-serif text-lg text-burgundy font-medium">Store Hours</h3>
+                  <p class="text-sm text-stone-700 mt-1">Monday – Sunday: 11:00 AM – 8:00 PM</p>
+                  <p class="text-[11px] text-stone-500 mt-0.5">Placeholder hours — please confirm before visiting</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location Map Card -->
+          <div class="lg:col-span-7 bg-blush rounded-3xl overflow-hidden border border-gold/30 shadow-card min-h-[360px] relative">
+            <iframe
+              title="DLF City Phase 4 Gurgaon Location Map"
+              src="https://www.google.com/maps?q=DLF+City+Phase+4,+Gurgaon,+Haryana,+India&output=embed"
+              class="w-full h-full min-h-[360px] border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       11. FOOTER
+  ========================================================== -->
+  <footer class="bg-burgundy-dark text-ivory pt-16 pb-10 border-t border-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-ivory/15">
+        <!-- Brand Column -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-full border border-gold bg-burgundy text-gold-soft flex items-center justify-center font-serif text-lg font-semibold">
+              N
+            </div>
+            <span class="font-serif text-2xl font-medium">Nandani Boutique</span>
+          </div>
+          <p class="text-blush/80 text-sm leading-relaxed mb-5">
+            Luxury Indian ethnic wear boutique in DLF City Phase 4, Gurgaon, Haryana. Celebrating timeless craftsmanship and graceful silhouettes.
+          </p>
+          <div class="flex items-center gap-3">
+            <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-ivory/10 hover:bg-gold hover:text-burgundy-dark flex items-center justify-center transition-colors">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-ivory/10 hover:bg-gold hover:text-burgundy-dark flex items-center justify-center transition-colors">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="#" aria-label="Pinterest" class="w-9 h-9 rounded-full bg-ivory/10 hover:bg-gold hover:text-burgundy-dark flex items-center justify-center transition-colors">
+              <i data-lucide="globe" class="w-4 h-4"></i>
+            </a>
+            <a href="#whatsapp-enquiry" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-ivory/10 hover:bg-gold hover:text-burgundy-dark flex items-center justify-center transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-serif text-lg text-gold-soft mb-4">Quick Navigation</h4>
+          <ul class="space-y-2.5 text-sm text-blush/80">
+            <li><a href="#home" class="hover:text-gold-soft transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-gold-soft transition-colors">About Nandani Boutique</a></li>
+            <li><a href="#featured" class="hover:text-gold-soft transition-colors">Featured Collection</a></li>
+            <li><a href="#new-arrivals" class="hover:text-gold-soft transition-colors">New Arrivals</a></li>
+            <li><a href="#lookbook" class="hover:text-gold-soft transition-colors">Fashion Lookbook</a></li>
+            <li><a href="#contact" class="hover:text-gold-soft transition-colors">Contact & Location</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div>
+          <h4 class="font-serif text-lg text-gold-soft mb-4">Categories</h4>
+          <ul class="space-y-2.5 text-sm text-blush/80">
+            <li><a href="#featured" onclick="applyFilter('Sarees')" class="hover:text-gold-soft transition-colors">Sarees</a></li>
+            <li><a href="#featured" onclick="applyFilter('Suits')" class="hover:text-gold-soft transition-colors">Suits</a></li>
+            <li><a href="#featured" onclick="applyFilter('Lehengas')" class="hover:text-gold-soft transition-colors">Lehengas</a></li>
+            <li><a href="#featured" onclick="applyFilter('Kurtis')" class="hover:text-gold-soft transition-colors">Kurtis</a></li>
+            <li><a href="#featured" onclick="applyFilter('Dresses')" class="hover:text-gold-soft transition-colors">Dresses</a></li>
+            <li><a href="#featured" onclick="applyFilter('Festive')" class="hover:text-gold-soft transition-colors">Festive Collection</a></li>
+          </ul>
+        </div>
+
+        <!-- Location -->
+        <div>
+          <h4 class="font-serif text-lg text-gold-soft mb-4">Boutique Location</h4>
+          <p class="text-sm text-blush/80 leading-relaxed mb-2">
+            DLF City Phase 4<br />
+            Gurgaon, Haryana, India
+          </p>
+          <p class="text-xs text-blush/70 mb-1">Phone: +91 XXXXX XXXXX</p>
+          <p class="text-xs text-blush/70">Email: contact@example.com</p>
+        </div>
+      </div>
+
+      <!-- Disclaimer & Copyright -->
+      <div class="pt-8 text-center space-y-2">
+        <p class="text-[11px] text-blush/70 max-w-3xl mx-auto leading-relaxed">
+          <strong class="text-gold-soft">Demo Disclaimer:</strong> Product images, names, sample prices, store hours, phone, email, and WhatsApp numbers shown on this website are demonstration placeholders until officially verified and updated by Nandani Boutique. No actual inventory, designer brands, discounts, or live stock availability are claimed.
+        </p>
+        <p class="text-xs text-blush/60">
+          &copy; <span id="year"></span> Nandani Boutique, DLF City Phase 4, Gurgaon. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       7. PRODUCT DETAIL MODAL (WITH GALLERY, SIZE & COLOUR)
+  ========================================================== -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-burgundy-dark/70 modal-backdrop">
+    <div class="bg-ivory rounded-3xl max-w-5xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-gold/40 relative">
+      <!-- Close Button -->
+      <button id="close-modal" aria-label="Close product details"
+              class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-ivory/90 hover:bg-burgundy hover:text-ivory text-burgundy border border-gold/30 flex items-center justify-center transition-colors shadow-sm">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="grid md:grid-cols-12">
+        <!-- Left Gallery -->
+        <div class="md:col-span-6 p-5 sm:p-7 bg-blush-soft flex flex-col gap-4">
+          <div class="rounded-2xl overflow-hidden aspect-[4/5] bg-blush border border-gold/25">
+            <img id="modal-main-img" src="" alt="" class="w-full h-full object-cover transition-all duration-300" />
+          </div>
+          <div id="modal-thumbnails" class="grid grid-cols-3 gap-3">
+            <!-- Thumbnails injected via JS -->
+          </div>
+        </div>
+
+        <!-- Right Details -->
+        <div class="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-3">
+              <span id="modal-category" class="text-[11px] uppercase tracking-[0.2em] font-semibold text-burgundy bg-blush px-3 py-1 rounded-full"></span>
+              <span id="modal-badge" class="text-[11px] uppercase tracking-[0.15em] font-medium text-gold bg-burgundy px-3 py-1 rounded-full"></span>
+            </div>
+
+            <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl text-burgundy font-medium mb-2"></h3>
+            <p id="modal-price" class="text-lg font-semibold text-burgundy-dark mb-1"></p>
+            <p class="text-[11px] text-stone-500 mb-5">Demo product &bull; Sample indicative price only (subject to boutique confirmation).</p>
+
+            <p id="modal-desc" class="text-sm text-stone-700 leading-relaxed mb-6"></p>
+
+            <!-- Size Selector -->
+            <div class="mb-6">
+              <div class="flex items-center justify-between mb-2">
+                <label class="text-xs font-semibold uppercase tracking-wider text-burgundy">Select Size</label>
+                <span id="selected-size-label" class="text-xs text-stone-600">M</span>
+              </div>
+              <div id="modal-sizes" class="flex flex-wrap gap-2">
+                <!-- Sizes injected via JS -->
+              </div>
+            </div>
+
+            <!-- Colour Swatch Selector -->
+            <div class="mb-7">
+              <div class="flex items-center justify-between mb-2">
+                <label class="text-xs font-semibold uppercase tracking-wider text-burgundy">Select Colour</label>
+                <span id="selected-colour-label" class="text-xs text-stone-600"></span>
+              </div>
+              <div id="modal-colours" class="flex flex-wrap gap-3">
+                <!-- Colour swatches injected via JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- WhatsApp CTA -->
+          <div class="space-y-3 pt-4 border-t border-gold/25">
+            <button id="modal-whatsapp-btn"
+                    class="w-full inline-flex items-center justify-center gap-2.5 bg-burgundy hover:bg-burgundy-dark text-ivory font-semibold text-xs sm:text-sm tracking-widest uppercase px-6 py-4 rounded-xl transition-all shadow-md hover:shadow-lg">
+              <i data-lucide="message-circle" class="w-4 h-4 text-gold-soft"></i>
+              Enquire on WhatsApp
+            </button>
+            <p class="text-[11px] text-center text-stone-500">
+              Pre-fills your WhatsApp message with product name, sample price, selected size & colour.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       LOOKBOOK LIGHTBOX MODAL
+  ========================================================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 modal-backdrop">
+    <button id="close-lightbox" aria-label="Close lookbook image"
+            class="absolute top-5 right-5 w-11 h-11 rounded-full bg-ivory/15 hover:bg-ivory/30 text-ivory flex items-center justify-center transition-colors">
+      <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+    <div class="max-w-3xl w-full text-center">
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] mx-auto rounded-2xl shadow-2xl border border-gold/30" />
+      <p id="lightbox-caption" class="font-serif text-xl text-gold-soft mt-4"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP BUTTON
+  ========================================================== -->
+  <button onclick="openGeneralWhatsApp()" aria-label="WhatsApp Enquiry"
+          class="fixed bottom-6 right-6 z-30 w-14 h-14 rounded-full bg-burgundy hover:bg-burgundy-dark text-ivory border-2 border-gold shadow-luxury flex items-center justify-center transition-transform hover:scale-110">
+    <i data-lucide="message-circle" class="w-6 h-6 text-gold-soft"></i>
+  </button>
+
+  <!-- =========================================================
+       APPLICATION DATA & LOGIC
+  ========================================================== -->
+  <script>
+    /**
+     * EDITABLE BOUTIQUE CONFIGURATION
+     * Replace placeholder WhatsApp number (country code + digits, no + or spaces)
+     * when verified by Nandani Boutique.
+     */
+    const BOUTIQUE_CONFIG = {
+      name: 'Nandani Boutique',
+      location: 'DLF City Phase 4, Gurgaon, Haryana',
+      whatsappNumber: '910000000000', // Editable placeholder until verified
+      displayPhone: '+91 XXXXX XXXXX',
+      displayEmail: 'contact@example.com'
+    };
+
+    const CATEGORIES = [
+      { id: 'All', label: 'All Collections', img: '' },
+      { id: 'Sarees', label: 'Sarees', img: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80' },
+      { id: 'Suits', label: 'Suits', img: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80' },
+      { id: 'Lehengas', label: 'Lehengas', img: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=600&q=80' },
+      { id: 'Kurtis', label: 'Kurtis', img: 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=600&q=80' },
+      { id: 'Dresses', label: 'Dresses', img: 'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&q=80' },
+      { id: 'Festive', label: 'Festive', img: 'https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?auto=format&fit=crop&w=600&q=80' },
+    ];
+
+    const DEMO_PRODUCTS = [
+      {
+        id: 'nb-01',
+        name: 'Royal Blush Banarasi Silk Saree (Demo)',
+        category: 'Sarees',
+        section: ['featured', 'trending'],
+        badge: 'Featured Demo',
+        samplePrice: '₹14,500',
+        desc: 'A graceful demo saree silhouette in rich blush-rose silk tones accented with traditional gold-toned woven motifs. Ideal for weddings and celebratory evenings.',
+        sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Tailoring'],
+        colours: [
+          { name: 'Blush Rose', hex: '#E3B6B1' },
+          { name: 'Deep Burgundy', hex: '#5B1626' },
+          { name: 'Champagne Gold', hex: '#C5A059' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80'
+        ]
+      },
+      {
+        id: 'nb-02',
+        name: 'Heritage Burgundy Bridal Lehenga (Demo)',
+        category: 'Lehengas',
+        section: ['featured', 'trending'],
+        badge: 'Festive Edit',
+        samplePrice: '₹32,000',
+        desc: 'A regal deep burgundy flared lehenga demo ensemble inspired by timeless bridal craftsmanship and delicate champagne gold detailing.',
+        sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Tailoring'],
+        colours: [
+          { name: 'Burgundy', hex: '#5B1626' },
+          { name: 'Ivory Gold', hex: '#EFE5D1' },
+          { name: 'Dusty Pink', hex: '#D8A7A7' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80'
+        ]
+      },
+      {
+        id: 'nb-03',
+        name: 'Ivory Zari Anarkali Suit Set (Demo)',
+        category: 'Suits',
+        section: ['featured', 'new'],
+        badge: 'New Arrival',
+        samplePrice: '₹9,800',
+        desc: 'Flowing ivory Anarkali suit demo set paired with a sheer dupatta, designed for effortless elegance at daytime festivities and intimate gatherings.',
+        sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Tailoring'],
+        colours: [
+          { name: 'Warm Ivory', hex: '#FAF7F2' },
+          { name: 'Soft Blush', hex: '#F3D5D2' },
+          { name: 'Wine', hex: '#6A1E30' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80'
+        ]
+      },
+      {
+        id: 'nb-04',
+        name: 'Champagne Tissue Festive Kurti (Demo)',
+        category: 'Kurtis',
+        section: ['featured', 'new'],
+        badge: 'New Arrival',
+        samplePrice: '₹4,500',
+        desc: 'Chic straight-cut festive kurti demo piece featuring subtle sheen and refined neckline detailing for polished everyday ethnic styling.',
+        sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Tailoring'],
+        colours: [
+          { name: 'Champagne', hex: '#D4AF37' },
+          { name: 'Blush Pink', hex: '#F3D5D2' },
+          { name: 'Ivory', hex: '#FAF7F2' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80'
+        ]
+      },
+      {
+        id: 'nb-05',
+        name: 'Rosewood Indo-Western Gown Dress (Demo)',
+        category: 'Dresses',
+        section: ['new', 'trending'],
+        badge: 'Trending Demo',
+        samplePrice: '₹11,200',
+        desc: 'A contemporary draped ethnic dress demo silhouette blending modern poise with soft Indian festive charm.',
+        sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Tailoring'],
+        colours: [
+          { name: 'Rosewood', hex: '#8E4352' },
+          { name: 'Deep Burgundy', hex: '#5B1626' },
+          { name: 'Gold Mist', hex: '#D7C097' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?auto=format&fit=crop&w=900&q=80'
+        ]
+      },
+      {
+        id: 'nb-06',
+        name: 'Utsav Gold Embroidered Festive Set (Demo)',
+        category: 'Festive',
+        section: ['new', 'trending'],
+        badge: 'Festive Demo',
+        samplePrice: '₹16,800',
+        desc: 'Celebrate special moments in this luminous festive demo ensemble curated with delicate shimmer and timeless drapery.',
+        sizes: ['XS', 'S', 'M', 'L', 'XL', 'Custom Tailoring'],
+        colours: [
+          { name: 'Antique Gold', hex: '#C5A059' },
+          { name: 'Burgundy', hex: '#5B1626' },
+          { name: 'Blush', hex: '#F3D5D2' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=900&q=80',
+          'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80'
+        ]
+      }
+    ];
+
+    const LOOKBOOK_IMAGES = [
+      { src: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80', caption: 'Silk Drapes & Timeless Borders' },
+      { src: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=900&q=80', caption: 'Bridal Heritage Silhouettes' },
+      { src: 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=80', caption: 'Graceful Festive Kurtis' },
+      { src: 'https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?auto=format&fit=crop&w=900&q=80', caption: 'Evening Soirée Elegance' },
+    ];
+
+    let activeCategory = 'All';
+    let currentModalProduct = null;
+    let selectedSize = 'M';
+    let selectedColour = '';
+
+    // Utility: Fallback image handler
+    function imgFallback(text) {
+      return `https://placehold.co/600x800/F7E7E6/5B1626?text=${encodeURIComponent(text)}`;
+    }
+
+    // Build WhatsApp URL with pre-filled text
+    function buildWhatsAppUrl(message) {
+      return `https://wa.me/${BOUTIQUE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    function openGeneralWhatsApp() {
+      const msg = `Hello ${BOUTIQUE_CONFIG.name}, I would like to enquire about your ethnic wear collections in ${BOUTIQUE_CONFIG.location}.`;
+      window.open(buildWhatsAppUrl(msg), '_blank', 'noopener');
+    }
+
+    function enquireProductQuick(productId) {
+      const p = DEMO_PRODUCTS.find(item => item.id === productId);
+      if (!p) return;
+      const msg = `Hello ${BOUTIQUE_CONFIG.name},\nI would like to enquire about:\n• Product: ${p.name}\n• Sample Price (Demo): ${p.samplePrice}\n• Category: ${p.category}\nPlease share availability and details.`;
+      window.open(buildWhatsAppUrl(msg), '_blank', 'noopener');
+    }
+
+    // Render Category Cards
+    function renderCategories() {
+      const grid = document.getElementById('category-grid');
+      const items = CATEGORIES.filter(c => c.id !== 'All');
+      grid.innerHTML = items.map(cat => `
+        <button onclick="applyFilter('${cat.id}', true)"
+                class="group text-left bg-ivory rounded-2xl overflow-hidden border border-gold/25 shadow-card hover:shadow-luxury transition-all duration-300">
+          <div class="aspect-[4/5] overflow-hidden bg-blush">
+            <img src="${cat.img}"
+                 onerror="this.onerror=null;this.src='${imgFallback(cat.label)}';"
+                 alt="${cat.label} category"
+                 class="w-full h-full object-cover img-zoom" />
+          </div>
+          <div class="p-3.5 text-center">
+            <h3 class="font-serif text-base sm:text-lg text-burgundy font-medium group-hover:text-gold transition-colors">${cat.label}</h3>
+            <span class="text-[10px] uppercase tracking-[0.18em] text-stone-500">Explore &rarr;</span>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    // Render Filter Tabs
+    function renderFilterTabs() {
+      const container = document.getElementById('filter-tabs');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const isActive = activeCategory === cat.id;
+        return `
+          <button onclick="applyFilter('${cat.id}', false)"
+                  class="whitespace-nowrap px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase transition-all border ${
+                    isActive
+                      ? 'bg-burgundy text-ivory border-burgundy shadow-sm'
+                      : 'bg-blush-soft text-burgundy border-gold/30 hover:border-burgundy'
+                  }">
+            ${cat.label}
+          </button>
+        `;
+      }).join('');
+    }
+
+    // Product Card HTML generator
+    function createProductCard(p) {
+      return `
+        <article class="group bg-ivory rounded-2xl overflow-hidden border border-gold/25 shadow-card hover:shadow-luxury transition-all duration-300 flex flex-col">
+          <div class="relative aspect-[4/5] overflow-hidden bg-blush cursor-pointer" onclick="openProductModal('${p.id}')">
+            <img src="${p.images[0]}"
+                 onerror="this.onerror=null;this.src='${imgFallback(p.category)}';"
+                 alt="${p.name}"
+                 class="w-full h-full object-cover img-zoom" />
+            <span class="absolute top-3 left-3 bg-burgundy/90 backdrop-blur-sm text-gold-soft text-[10px] uppercase tracking-[0.16em] font-semibold px-3 py-1 rounded-full">
+              ${p.badge}
+            </span>
+          </div>
+          <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.2em] text-gold font-semibold mb-1">${p.category}</p>
+              <h3 class="font-serif text-lg text-burgundy font-medium leading-snug mb-1.5 cursor-pointer hover:text-gold transition-colors" onclick="openProductModal('${p.id}')">
+                ${p.name}
+              </h3>
+              <p class="text-sm font-semibold text-burgundy-dark mb-4">
+                Sample Price: ${p.samplePrice} <span class="text-[11px] font-normal text-stone-500">(Demo)</span>
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-3 border-t border-gold/20">
+              <button onclick="openProductModal('${p.id}')"
+                      class="py-2.5 px-3 rounded-xl border border-burgundy/30 text-burgundy hover:bg-blush text-[11px] font-semibold uppercase tracking-wider transition-colors">
+                View Details
+              </button>
+              <button onclick="enquireProductQuick('${p.id}')"
+                      class="py-2.5 px-3 rounded-xl bg-burgundy hover:bg-burgundy-dark text-ivory text-[11px] font-semibold uppercase tracking-wider inline-flex items-center justify-center gap-1.5 transition-colors">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5 text-gold-soft"></i>
+                WhatsApp
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderProductSections() {
+      // Featured (filtered)
+      const featuredGrid = document.getElementById('featured-grid');
+      const filtered = activeCategory === 'All'
+        ? DEMO_PRODUCTS
+        : DEMO_PRODUCTS.filter(p => p.category === activeCategory);
+
+      featuredGrid.innerHTML = filtered.length
+        ? filtered.map(createProductCard).join('')
+        : `<p class="col-span-full text-center py-12 text-stone-500">No demo products found in this category.</p>`;
+
+      // New Arrivals
+      document.getElementById('new-arrivals-grid').innerHTML =
+        DEMO_PRODUCTS.filter(p => p.section.includes('new')).map(createProductCard).join('');
+
+      // Trending
+      document.getElementById('trending-grid').innerHTML =
+        DEMO_PRODUCTS.filter(p => p.section.includes('trending')).map(createProductCard).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function applyFilter(categoryId, shouldScroll = false) {
+      activeCategory = categoryId;
+      document.getElementById('active-filter-label').textContent =
+        categoryId === 'All' ? 'All Collections' : categoryId;
+      renderFilterTabs();
+      renderProductSections();
+      if (shouldScroll) {
+        document.getElementById('featured').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // Lookbook
+    function renderLookbook() {
+      const grid = document.getElementById('lookbook-grid');
+      grid.innerHTML = LOOKBOOK_IMAGES.map((item, idx) => `
+        <button onclick="openLightbox(${idx})"
+                class="group relative aspect-[3/4] rounded-2xl overflow-hidden border border-gold/30 text-left">
+          <img src="${item.src}"
+               onerror="this.onerror=null;this.src='${imgFallback(item.caption)}';"
+               alt="${item.caption}"
+               class="w-full h-full object-cover img-zoom" />
+          <div class="absolute inset-0 bg-gradient-to-t from-burgundy-dark/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
+            <p class="font-serif text-sm text-gold-soft">${item.caption}</p>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    // Product Detail Modal
+    function openProductModal(productId) {
+      const p = DEMO_PRODUCTS.find(item => item.id === productId);
+      if (!p) return;
+      currentModalProduct = p;
+      selectedSize = 'M';
+      selectedColour = p.colours[0].name;
+
+      document.getElementById('modal-category').textContent = p.category;
+      document.getElementById('modal-badge').textContent = p.badge;
+      document.getElementById('modal-title').textContent = p.name;
+      document.getElementById('modal-price').textContent = `Sample Price: ${p.samplePrice} (Demo)`;
+      document.getElementById('modal-desc').textContent = p.desc;
+
+      const mainImg = document.getElementById('modal-main-img');
+      mainImg.src = p.images[0];
+      mainImg.alt = p.name;
+
+      // Thumbnails
+      const thumbs = document.getElementById('modal-thumbnails');
+      thumbs.innerHTML = p.images.map((img, i) => `
+        <button onclick="document.getElementById('modal-main-img').src='${img}'"
+                class="rounded-xl overflow-hidden aspect-square border-2 ${i === 0 ? 'border-burgundy' : 'border-transparent hover:border-gold'} transition-colors">
+          <img src="${img}" alt="Thumbnail ${i + 1}" class="w-full h-full object-cover" />
+        </button>
+      `).join('');
+
+      renderModalOptions();
+
+      const modal = document.getElementById('product-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderModalOptions() {
+      if (!currentModalProduct) return;
+      document.getElementById('selected-size-label').textContent = selectedSize;
+      document.getElementById('selected-colour-label').textContent = selectedColour;
+
+      document.getElementById('modal-sizes').innerHTML = currentModalProduct.sizes.map(size => `
+        <button onclick="selectedSize='${size}'; renderModalOptions();"
+                class="px-3.5 py-2 rounded-xl text-xs font-medium border transition-colors ${
+                  selectedSize === size
+                    ? 'bg-burgundy text-ivory border-burgundy'
+                    : 'bg-blush-soft text-burgundy border-gold/30 hover:border-burgundy'
+                }">
+          ${size}
+        </button>
+      `).join('');
+
+      document.getElementById('modal-colours').innerHTML = currentModalProduct.colours.map(c => `
+        <button onclick="selectedColour='${c.name}'; renderModalOptions();"
+                title="${c.name}"
+                class="w-9 h-9 rounded-full border-2 transition-transform hover:scale-105 ${
+                  selectedColour === c.name ? 'border-burgundy ring-2 ring-gold/60 ring-offset-2' : 'border-stone-300'
+                }"
+                style="background-color: ${c.hex};">
+        </button>
+      `).join('');
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById('product-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('modal-whatsapp-btn').addEventListener('click', () => {
+      if (!currentModalProduct) return;
+      const msg = `Hello ${BOUTIQUE_CONFIG.name},\nI am interested in the following item:\n• Product: ${currentModalProduct.name}\n• Sample Price (Demo): ${currentModalProduct.samplePrice}\n• Selected Size: ${selectedSize}\n• Selected Colour: ${selectedColour}\nPlease share availability and booking details.`;
+      window.open(buildWhatsAppUrl(msg), '_blank', 'noopener');
+    });
+
+    document.getElementById('close-modal').addEventListener('click', closeProductModal);
+    document.getElementById('product-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'product-modal') closeProductModal();
+    });
+
+    // Lightbox
+    function openLightbox(index) {
+      const item = LOOKBOOK_IMAGES[index];
+      document.getElementById('lightbox-img').src = item.src;
+      document.getElementById('lightbox-caption').textContent = item.caption;
+      const lb = document.getElementById('lightbox-modal');
+      lb.classList.remove('hidden');
+      lb.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      const lb = document.getElementById('lightbox-modal');
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    document.getElementById('close-lightbox').addEventListener('click', closeLightbox);
+    document.getElementById('lightbox-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'lightbox-modal') closeLightbox();
+    });
+
+    // Quick WhatsApp Form
+    document.getElementById('quick-whatsapp-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('wa-name').value.trim();
+      const cat = document.getElementById('wa-category').value;
+      const size = document.getElementById('wa-size').value;
+      const note = document.getElementById('wa-message').value.trim();
+
+      const msg = `Hello ${BOUTIQUE_CONFIG.name},\nMy name is ${name}.\nI would like to enquire about:\n• Category: ${cat}\n• Preferred Size: ${size}\n${note ? '• Message: ' + note : ''}\nThank you!`;
+      window.open(buildWhatsAppUrl(msg), '_blank', 'noopener');
+
+      const feedback = document.getElementById('wa-feedback');
+      feedback.textContent = 'Opening WhatsApp with your pre-filled enquiry message (using editable placeholder number).';
+      feedback.classList.remove('hidden');
+    });
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Reveal on Scroll Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    // Initialize
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('year').textContent = new Date().getFullYear();
+      renderCategories();
+      renderFilterTabs();
+      renderProductSections();
+      renderLookbook();
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
